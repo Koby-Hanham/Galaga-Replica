@@ -1,0 +1,23 @@
+[
+    {
+        "type": "basic",
+        "speed": 5,
+        "image": "enemy1",
+        "scale": 0.1,
+        "health": 1
+    },
+    {
+        "type": "shooter",
+        "speed": 1,
+        "image": "enemy2",
+        "scale": 0.05,
+        "health": 1
+    },
+    {
+        "type": "tank",
+        "speed": 1,
+        "image": "enemy3",
+        "scale": 0.35,
+        "health": 3
+    }
+]
